@@ -1,7 +1,7 @@
 <!--
 ---
-event_date: "2026-11-21"
-recorded_at: "2026-11-21 03:46:32"
+event_date: "2026-12-02"
+recorded_at: "2026-12-02 16:07:00"
 domain: "work"
 type: "component"
 client: "codex"
@@ -25,7 +25,7 @@ superseded_by: null
 Everyday tasks. Resume creation. Coding workflows.<br />
 Thoughtful interfaces for people. Clear context and boundaries for agents.
 
-[Personal site](https://bihangchi9-creator.github.io/spike-zone/) · [Try Folio](https://resume.puppytodo.ai/) · [GitHub](https://github.com/bihangchi9-creator)
+[Personal site](https://bihangchi9-creator.github.io/spike-zone/) · [Try Folio](https://resume.puppytodo.ai/) · [Folio Bench](https://github.com/bihangchi9-creator/folio-resume-bench) · [GitHub](https://github.com/bihangchi9-creator)
 
 </div>
 
@@ -44,11 +44,22 @@ for you to review. **You keep the final say.**
 No built-in chatbot or model calls — the product provides the workspace;
 the intelligence comes from the agent you already use.
 
-[Open the workspace ↗](https://resume.puppytodo.ai/) · [Public Agent Skill ↗](https://github.com/suntianchong/folio-resume-skill)
+[Open the workspace ↗](https://resume.puppytodo.ai/) · [Public Agent Skill ↗](https://github.com/suntianchong/folio-resume-skill) · [Open Benchmark ↗](https://github.com/bihangchi9-creator/folio-resume-bench)
 
 <sub>The public Skill is maintained in a collaborator's repository. The product source remains private.</sub>
 
-### 02 / 点点 · Diandian
+### 02 / Folio Resume Bench
+**Measuring what product context, skills and models each contribute.**<br />
+`Open source` · `Dual-track benchmark` · `Track B PRs welcome`
+
+An open-source Agent-native evaluation suite built around Folio: **Track A**
+runs 54 strictly isolated ablation trials across Codex, Gemini and DeepSeek
+with 35 rendered A4 previews; **Track B (`You × Your Agent`)** invites you to
+bring your own Agent using our co-evaluation Skill and submit an anonymized PR.
+
+[Explore the benchmark ↗](https://github.com/bihangchi9-creator/folio-resume-bench) · [Join Track B (Submit a PR) ↗](https://github.com/bihangchi9-creator/folio-resume-bench/blob/main/community-runs/README.md)
+
+### 03 / 点点 · Diandian
 **A shared task workspace for people and agents.**<br />
 `In development` · `Private source` · `Collaborative project`
 
@@ -60,7 +71,7 @@ and human confirmation make the handoff visible — not another chat to lose tra
 
 <sub>Private work in progress; no public demo or source link yet.</sub>
 
-### 03 / Lark Agent Bridge
+### 04 / Lark Agent Bridge
 **Bring your local coding agent into Feishu / Lark.**<br />
 `Open source` · `TypeScript` · `DSH / CLI / IDE adapters`
 

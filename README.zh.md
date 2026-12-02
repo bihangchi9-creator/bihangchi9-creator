@@ -1,7 +1,7 @@
 <!--
 ---
-event_date: "2026-11-21"
-recorded_at: "2026-11-21 03:46:32"
+event_date: "2026-12-02"
+recorded_at: "2026-12-02 16:07:00"
 domain: "work"
 type: "component"
 client: "codex"
@@ -25,7 +25,7 @@ superseded_by: null
 从日常待办、简历共创，到飞书里的编码协作。<br />
 给人好用的界面，给 Agent 清楚的现场与边界。
 
-[个人网站](https://bihangchi9-creator.github.io/spike-zone/) · [体验 Folio](https://resume.puppytodo.ai/) · [GitHub](https://github.com/bihangchi9-creator)
+[个人网站](https://bihangchi9-creator.github.io/spike-zone/) · [体验 Folio](https://resume.puppytodo.ai/) · [开源 Benchmark](https://github.com/bihangchi9-creator/folio-resume-bench/blob/main/README.zh-CN.md) · [GitHub](https://github.com/bihangchi9-creator)
 
 </div>
 
@@ -43,11 +43,21 @@ superseded_by: null
 不内置聊天机器人，也不在产品内调用模型：产品提供工作台，
 智能来自你已经在用的 Agent。
 
-[打开工作台 ↗](https://resume.puppytodo.ai/) · [公开 Agent Skill ↗](https://github.com/suntianchong/folio-resume-skill)
+[打开工作台 ↗](https://resume.puppytodo.ai/) · [公开 Agent Skill ↗](https://github.com/suntianchong/folio-resume-skill) · [开源 Benchmark ↗](https://github.com/bihangchi9-creator/folio-resume-bench/blob/main/README.zh-CN.md)
 
 <sub>公开 Skill 由协作者的仓库维护；产品源码保持私有。</sub>
 
-### 02 / 点点 · Diandian
+### 02 / Folio Resume Bench
+**把「产品现场」「垂类 Skill」与「模型」的贡献拆开测清楚。**<br />
+`开源` · `双轨评测基准` · `欢迎提交 Track B PR`
+
+围绕 Folio 构建的开源 Agent-native 评测套件：**Track A** 在四层隔离下完成
+Codex、Gemini、DeepSeek 三大家族 54 局消融实测与 35 张真实 A4 排版图；
+**Track B（你 × 你的 Agent）** 附带专用评测 Skill，欢迎带上你自己的 Agent 一起实测并提交脱敏 PR。
+
+[查看 Benchmark ↗](https://github.com/bihangchi9-creator/folio-resume-bench/blob/main/README.zh-CN.md) · [参与 Track B 提 PR ↗](https://github.com/bihangchi9-creator/folio-resume-bench/blob/main/community-runs/README.md)
+
+### 03 / 点点 · Diandian
 **让人和 Agent 使用同一份任务事实。**<br />
 `开发中` · `源码私有` · `协作项目`
 
@@ -58,7 +68,7 @@ superseded_by: null
 
 <sub>私有开发项目，暂不提供公开体验或源码链接。</sub>
 
-### 03 / Lark Agent Bridge
+### 04 / Lark Agent Bridge
 **在飞书 / Lark 里，与本地编码 Agent 协作。**<br />
 `开源` · `TypeScript` · `DSH / CLI / IDE 适配`
 
